@@ -12,21 +12,23 @@ Following are main functions and key references. For details, please refer the p
 
     * Lee, S., Fuchsberger, C., Kim, S., Scott, L. (2016) An efficient resampling method for calibrating single and gene-based rare variant association analysis in case-control studies, *Biostatistics*, 17, 1-15.
 
-3. SKAT_CommonRare: joint test for common and rare variants
+3. SKAT_CommonRare function: joint test for common and rare variants
 
     * Ionita-Laza, I., Lee, S., Makarov, V., Buxbaum, J. Lin, X. (2013). Sequence kernel association tests for the combined effect of rare and common variants. *AJHG*, 92, 841-853. 
 
-4. SKAT_ChrX: X-chromosome test
+4. SKAT_ChrX function: X-chromosome test
 
     * Ma, C., Boehnke, M., Lee, S. and the GoT2D investigators (2015) Evaluating the calibration and power of three gene-based association tests for the X chromosome, *Genetic Epidemiology*, 39, 499-508.
  
-5. SKAT_NULL_emmaX: Kinship adjustment 
+5. SKAT_NULL_emmaX function: Kinship adjustment 
 
 6. SSD functions: plink binary file related functions
 
+7. Power_Continuous, ...: power calculation functions 
+
 ## Link
-* SKAT CRAN: [CRAN home](https://cran.r-project.org/web/packages/SKAT/index.html)
-* SKAT google group: [LINK](https://groups.google.com/forum/#!forum/skat_slee)
+* SKAT CRAN: [Link](https://cran.r-project.org/web/packages/SKAT/index.html)
+* SKAT google group: [Link](https://groups.google.com/forum/#!forum/skat_slee)
 * Example dataset: [Download](https://github.com/leeshawn/SKAT/blob/master/vignettes/Example.zip)  
 
 
