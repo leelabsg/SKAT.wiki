@@ -1,6 +1,7 @@
 Welcome to SKAT wiki! SKAT is an R-package for gene/region-based multiple variant tests. It has functions for Burden test, SKAT, and SKAT-O with adjusting for covariates and kinship. 
 
 ## Main Functions and key references
+Following are main functions and key references. For details, please refer the package [manual](https://cran.r-project.org/web/packages/SKAT/SKAT.pdf) and [vignettes](https://cran.r-project.org/web/packages/SKAT/vignettes/SKAT.pdf).
 
 1. SKAT: Burden test, SKAT, and SKAT-O 
 
@@ -25,7 +26,7 @@ Welcome to SKAT wiki! SKAT is an R-package for gene/region-based multiple varian
 6. SSD functions: plink binary file related functions
 
 ## Link
-* SKAT CRAN: [CRAN home](https://cran.r-project.org/web/packages/SKAT/index.html), [Vignettes](https://cran.r-project.org/web/packages/SKAT/vignettes/SKAT.pdf)
+* SKAT CRAN: [CRAN home](https://cran.r-project.org/web/packages/SKAT/index.html)
 * SKAT google group: [LINK](https://groups.google.com/forum/#!forum/skat_slee)
 * Example dataset: [Download](https://github.com/leeshawn/SKAT/blob/master/vignettes/Example.zip)  
 
